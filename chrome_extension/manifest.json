@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "LCSC CAD Extractor",
+  "version": "0.1.0",
+  "description": "Extract LCSC part numbers from JLCPCB/LCSC pages and download symbol, footprint, and 3D files.",
+  "permissions": ["activeTab", "downloads", "scripting", "storage"],
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LCSC CAD Extractor"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.jlcpcb.com/*",
+        "https://jlcpcb.com/*",
+        "https://*.lcsc.com/*",
+        "https://lcsc.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html"
+}

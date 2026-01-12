@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>LCSC CAD Extractor Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>LCSC CAD Extractor Options</h1>
+      <p class="description">
+        Set the base URL for the CAD extraction API. The extension expects the
+        following endpoints:
+      </p>
+      <ul>
+        <li><code>/api/lcsc/&lt;partNumber&gt;/symbol</code></li>
+        <li><code>/api/lcsc/&lt;partNumber&gt;/footprint</code></li>
+        <li><code>/api/lcsc/&lt;partNumber&gt;/model3d</code></li>
+      </ul>
+      <label class="field">
+        <span>CAD API Base URL</span>
+        <input id="base-url" type="url" placeholder="http://localhost:5173" />
+      </label>
+      <div class="actions">
+        <button id="save">Save</button>
+        <span id="status" class="status"></span>
+      </div>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

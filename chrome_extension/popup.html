@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>LCSC CAD Extractor</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>LCSC CAD Extractor</h1>
+      <label class="field">
+        <span>Detected LCSC Part #</span>
+        <input id="part-number" type="text" placeholder="C123456" />
+      </label>
+      <div class="actions">
+        <button id="detect">Detect</button>
+        <button id="download" class="primary">Download CAD Files</button>
+      </div>
+      <p id="status" class="status"></p>
+      <p class="hint">
+        Configure the CAD API endpoint in <a id="open-options" href="#">Options</a>.
+      </p>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
